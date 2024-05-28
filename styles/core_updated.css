@@ -1,0 +1,20 @@
+/* {filename} */
+:root {{
+    --primary-color: #8b5cf6;
+    --secondary-color: #1e293b;
+    --font-family: 'Roboto', sans-serif;
+    --spacing-unit: 16px;
+}}
+
+.container {{
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: calc(var(--spacing-unit) * 2);
+}}
+
+.box {{
+    background: var(--secondary-color);
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: var(--spacing-unit);
+}}

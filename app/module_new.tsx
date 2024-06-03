@@ -2,19 +2,19 @@
 'use client';
 
 import {{ useState }} from 'react';
-import styles from './Button.module.css';
+import styles from './List.module.css';
 
 interface CardProps {{
     label: Data;
-    onSubmit?: (options: string) => void;
+    onChange?: (data: Config) => void;
 }}
 
-export default function DataList({{ data, onSubmit }}: CardProps) {{
+export default function Modal({{ label, onClick }}: CardProps) {{
     const [isActive, setIsActive] = useState(false);
 
     const handleClick = () => {{
         setIsActive(!isActive);
-        onChange?.(content);
+        onChange?.(data);
     }};
 
     return (

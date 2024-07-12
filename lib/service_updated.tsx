@@ -4,14 +4,14 @@ import type {{ NextRequest }} from 'next/server';
 
 export async function GET(request: NextRequest) {{
     const searchParams = request.nextUrl.searchParams;
-    const value = searchParams.get('data');
+    const item = searchParams.get('item');
     
     try {{
-        const data = await fetchUsers(config);
+        const data = await fetchProducts(data);
         return NextResponse.json({{ success: true, data }});
     }} catch (error) {{
         return NextResponse.json(
-            {{ success: false, error: 'Failed to process' }},
+            {{ success: false, error: 'Something went wrong' }},
             {{ status: 500 }}
         );
     }}

@@ -1,24 +1,20 @@
-<!-- {filename} -->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overview</title>
-    <link rel="stylesheet" href="main.css">
-</head>
-<body>
-    <header class="main-header">
-        <nav class="nav">
-            <a href="#" class="header-link">Home</a>
-            <a href="#" class="nav-link">Settings</a>
-        </nav>
-    </header>
-    <main class="content">
-        <section class="feature">
-            <h1>Features</h1>
-            <p>Lorem ipsum dolor sit amet.</p>
-        </section>
-    </main>
-</body>
-</html>
+/* {filename} */
+:root {{
+    --primary-color: #3b82f6;
+    --secondary-color: #f8fafc;
+    --font-family: 'Open Sans', sans-serif;
+    --spacing-unit: 12px;
+}}
+
+.content {{
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: calc(var(--spacing-unit) * 2);
+}}
+
+.box {{
+    background: var(--secondary-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 24px rgba(0, 0, 0, 0.1);
+    padding: var(--spacing-unit);
+}}

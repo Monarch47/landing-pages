@@ -1,20 +1,24 @@
-/* {filename} */
-:root {{
-    --primary-color: #f59e0b;
-    --secondary-color: #f1f5f9;
-    --font-family: 'Open Sans', sans-serif;
-    --spacing-unit: 16px;
-}}
-
-.wrapper {{
-    max-width: 1400px;
-    margin: 0 auto;
-    padding: calc(var(--spacing-unit) * 2);
-}}
-
-.panel {{
-    background: var(--secondary-color);
-    border-radius: 16px;
-    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
-    padding: var(--spacing-unit);
-}}
+<!-- {filename} -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overview</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="site-nav">
+            <a href="#" class="nav-link">Overview</a>
+            <a href="#" class="header-link">Analytics</a>
+        </nav>
+    </header>
+    <main class="page-content">
+        <section class="feature">
+            <h1>Welcome</h1>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </section>
+    </main>
+</body>
+</html>

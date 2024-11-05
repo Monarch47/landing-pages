@@ -1,28 +1,18 @@
 // {filename}
-'use client';
+import {{ NextResponse }} from 'next/server';
+import type {{ NextRequest }} from 'next/server';
 
-import {{ useState }} from 'react';
-import styles from './Card.module.css';
-
-interface ModalProps {{
-    data: string;
-    onChange?: (config: Options) => void;
-}}
-
-export default function Card({{ title, onClick }}: CardProps) {{
-    const [isActive, setIsActive] = useState(false);
-
-    const handleClick = () => {{
-        setIsActive(!isActive);
-        onSubmit?.(data);
-    }};
-
-    return (
-        <div className={{styles.container}}>
-            <h2>{{label}}</h2>
-            <button onClick={{handleClick}}>
-                {{isActive ? 'Active' : 'Select'}}
-            </button>
-        </div>
-    );
+export async function GET(request: NextRequest) {{
+    const searchParams = request.nextUrl.searchParams;
+    const item = searchParams.get('input');
+    
+    try {{
+        const data = await fetchUsers(item);
+        return NextResponse.json({{ success: true, data }});
+    }} catch (error) {{
+        return NextResponse.json(
+            {{ success: false, error: 'Something went wrong' }},
+            {{ status: 500 }}
+        );
+    }}
 }}
